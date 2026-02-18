@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-slackify-markdown",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Developer Tools"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/picopicos/n8n-nodes-slackify-markdown?tab=readme-ov-file"
+			}
+		],
+		"genericDocumentation": [
+			{
+				"url": "https://github.com/jsarafajr/slackify-markdown"
+			}
+		]
+	}
+}
